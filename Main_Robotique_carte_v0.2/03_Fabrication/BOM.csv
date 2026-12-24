@@ -1,0 +1,22 @@
+﻿Reperes;Quantite;Designation / valeur;Reference fabricant;Montage
+J17, J18;2;Barrette femelle 1x15 2,54;generique;sur carte
+J2, J3, J4, J5, J6;5;1x3 male 2,54 (capteur EMG);generique;sur carte
+U2;1;MCP3208-CI/P;MCP3208-CI/P (Microchip), DIP-16;sur carte
+J7, J8, J9, J10, J11;5;Connecteur 1x2 male 2,54 (Flex);generique;sur carte
+R6, R7, R8, R9, R10;5;47k;generique;sur carte
+R1, R2, R3, R4, R5;5;220R;generique;sur carte
+J12, J13, J14, J15, J16;5;Connecteur 1x3 male 2,54 (servo);generique;sur carte
+J1;1;Bornier 5,08 : 5V GND;generique;sur carte
+C1;1;1000uF 16V (1=+);generique;sur carte
+C2;1;470uF 16V (1=+);generique;sur carte
+D1;1;10SQ045 (1=cathode);10SQ045;sur carte
+D2;1;1N5819 (1=cathode);1N5819;sur carte
+C3;1;100nF;generique;sur carte
+C4;1;10uF (1=+);generique;sur carte
+F1;1;Fusible T6,3A 250V 5x20 temporise + porte-fusible en ligne 10A;generique;hors carte
+-;1;Alimentation regulee 5V 6A minimum;generique;hors carte
+-;1;ESP32 DevKit V1 30 broches (ESP32-WROOM-32);generique;enfiche J17/J18
+-;4;SG90 servo 180 deg;generique;J13-J16
+-;1;MG996R servo 180 deg (pouce);generique;J12
+-;5;MyoWare 2.0;SparkFun;J2-J6
+-;5;Capteur de flexion resistif;generique;J7-J11

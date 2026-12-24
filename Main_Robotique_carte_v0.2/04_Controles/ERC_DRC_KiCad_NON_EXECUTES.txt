@@ -1,0 +1,3 @@
+KiCad n est pas disponible dans l environnement de generation.
+Aucun ERC ni DRC KiCad n a ete execute : il n existe pas de rapport KiCad.
+Les deux autres fichiers de ce dossier viennent de scripts maison.

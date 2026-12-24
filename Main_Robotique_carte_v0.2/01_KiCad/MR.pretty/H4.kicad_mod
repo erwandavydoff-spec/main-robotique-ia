@@ -1,0 +1,1 @@
+(footprint "H4" (version 20221018) (generator main_robotique) (layer "F.Cu") (fp_text reference "H4" (at 0.00 -4.00) (layer "F.SilkS") (effects (font (size 1 1) (thickness .15)))) (fp_text value "M3" (at 0 2.2) (layer "F.Fab") (effects (font (size 1 1) (thickness .15)))) (pad "" np_thru_hole circle (at 0.000 0.000) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask")))

@@ -1,0 +1,8 @@
+Main Robotique IA - carte rev 0.2 (PROTOTYPE, non validee pour fabrication)
+01_KiCad       projet : ouvrir main_robotique.kicad_pro
+02_Gerber      Gerber + percages PTH / NPTH (generes par script, pas par KiCad)
+03_Fabrication BOM.csv, positions.csv
+04_Controles   controles internes ; aucun ERC/DRC KiCad
+05_Dossier     dossier technique, schema PDF, apercu, points a valider
+06_Firmware    programme ESP32 (non compile)
+Remplace la version 0.1.

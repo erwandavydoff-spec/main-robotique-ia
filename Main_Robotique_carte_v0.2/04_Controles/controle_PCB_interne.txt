@@ -1,0 +1,16 @@
+CONTROLE PCB INTERNE (script, ce n est PAS le DRC de KiCad)
+Regles : isolement 0,2 mm, bord 0,3 mm
+Isolement < 0,2 mm : 0
+Nets ouverts : []
+Cuivre < 0,3 mm du bord : 0
+Pistes : 2041  Vias : 6  Pastilles : 124
+Dimensions : 121.9 x 91.4 mm, 2 couches
+Collisions entre encombrements estimes : []
+F_Cu.gtl : 126 pastilles, 1204 segments ; attendu 1204 segments
+  trous PTH sans pastille : 0
+B_Cu.gbl : 126 pastilles, 837 segments ; attendu 837 segments
+  trous PTH sans pastille : 0
+Percages : 126 metallises, 4 non metallises
+Paroi minimale entre trous : 1.00 mm
+Anneau cuivre minimal : 0.30 mm
+Cuivre le plus proche d un trou de fixation : 2.90 mm

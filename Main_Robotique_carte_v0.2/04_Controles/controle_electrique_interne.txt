@@ -1,0 +1,4 @@
+CONTROLE ELECTRIQUE INTERNE (script, ce n est PAS l ERC de KiCad)
+Symboles : 37 ; broches : 124 ; non-connexions declarees : 12
+Erreurs de connexion : 0
+Ecarts schema / PCB : 0
